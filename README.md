@@ -1,57 +1,26 @@
-<p align="center">
-  <img src="https://socialify.git.ci/frandiaz99/frandiaz99/image?description=1&descriptionEditable=Information%20Systems%20Graduate%20%C2%B7%20National%20University%20of%20La%20Plata%20(UNLP)&font=Jost&owner=1&pattern=Circuit%20Board&theme=Dark" alt="frandiaz99" width="700" height="300" />
-</p>
+## Francisco Diaz Malbran
 
-## About Me
-- 🎓 Information Systems graduate from the National University of La Plata (UNLP)
-- 🌍 Based in La Plata, Buenos Aires, Argentina
-- ✉️ Contact me at [fdmalbran@gmail.com](mailto:fdmalbran@gmail.com)
+Junior AI Engineer and Full Stack Developer in La Plata, Argentina.
+I build LLM agents, RAG systems and REST APIs in Python, and I check that they work with evals and tests.
 
-## Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/frandiazmalbran) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/francisco-diaz-308b631a1) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@frandiax99)
+- Full Stack Developer at the Ministry of Economy of the Province of Buenos Aires (React, C#, MySQL), since April 2026
+- B.Sc. in Information Systems, UNLP: coursework completed, thesis in progress on energy measurement on an HPC cluster (SLURM, RAPL, NVML, 8x NVIDIA A100)
+- Three years as an insurance advisor before software, which is where my main project comes from
 
-## Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,html,css,bash,mysql,pandas,anaconda,latex&theme=dark" alt="Python, Java, C++, JavaScript, HTML, CSS, Bash, MySQL, Pandas, Anaconda, LaTeX" />
-</p>
+### Featured projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [IA-seguros](https://github.com/frandiaz99/IA-seguros) | Car insurance agent that answers from the customer's own policy, cites each clause and asks a person before filing a claim. Accuracy 0.71 to 0.90 on a 31-case eval, 154 tests | Python, LangGraph, RAG, Chroma, Pydantic |
+| [Racional API](https://github.com/frandiaz99/vialidad_grafo) | REST API around a 1980s Fortran storm drain program. Matches the original on real 99 and 41 node networks | FastAPI, Pydantic, Docker, GitHub Actions |
+| [ArreglaYa](https://github.com/frandiaz99/ArreglaYa) | Photo of something broken, diagnosis with Claude vision and a ranked list of nearby professionals | TypeScript, Claude API, Zod |
+| [Mis Presupuestos](https://github.com/frandiaz99/mispresupuestos) | Quotes and payments for freelancers, with a demo mode | Next.js, Supabase, Vitest, Playwright |
+| [Plancito](https://github.com/frandiaz99/leira-app) | Android app to plan places with friends, with live groups | Kotlin, Jetpack Compose, Supabase |
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=frandiaz99&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+### Stack
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frandiaz99/frandiaz99/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frandiaz99/frandiaz99/output/github-snake.svg" />
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/frandiaz99/frandiaz99/output/github-snake.svg" />
-  </picture>
-</p>
+Python · TypeScript · SQL · C# · FastAPI · React · Next.js · LangGraph · Chroma · PostgreSQL · MySQL · Docker · GitHub Actions · Claude Code · MCP
 
-<details>
-  <summary>⚡ GitHub Stats</summary>
-  <br>
-  <div align="center">
-    <img align="center" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=frandiaz99&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="195px" />
-    <img align="center" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=frandiaz99&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="195px" />
-  </div>
-</details>
+### Contact
 
-<details>
-  <summary>🎓 University Coursework</summary>
-  <br>
-  <div align="center">
-    <a href="https://github.com/frandiaz99/AlgoritmosYEstructurasDeDatos"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=frandiaz99&repo=AlgoritmosYEstructurasDeDatos&theme=tokyonight&hide_border=true" alt="Algorithms and Data Structures"></a>
-    <a href="https://github.com/frandiaz99/Dise-oDeBaseDeDatos"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=frandiaz99&repo=Dise-oDeBaseDeDatos&theme=tokyonight&hide_border=true" alt="Database Design"></a>
-    <a href="https://github.com/frandiaz99/FOD"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=frandiaz99&repo=FOD&theme=tokyonight&hide_border=true" alt="Fundamentals of Data Organization"></a>
-    <br>
-    <a href="https://github.com/frandiaz99/IngenieriaDeSoftware1"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=frandiaz99&repo=IngenieriaDeSoftware1&theme=tokyonight&hide_border=true" alt="Software Engineering I"></a>
-    <a href="https://github.com/frandiaz99/IntroduccionASistemasOperativos"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=frandiaz99&repo=IntroduccionASistemasOperativos&theme=tokyonight&hide_border=true" alt="Introduction to Operating Systems"></a>
-    <a href="https://github.com/frandiaz99/ProgramacionOrientadaAObjetos1"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=frandiaz99&repo=ProgramacionOrientadaAObjetos1&theme=tokyonight&hide_border=true" alt="Object-Oriented Programming I"></a>
-  </div>
-</details>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=frandiaz99&style=flat-square&color=7aa2f7&label=Profile+views" alt="Profile views" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/francisco-diaz-malbran) · fdmalbran@gmail.com
